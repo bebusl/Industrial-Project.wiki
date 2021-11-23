@@ -1,4 +1,4 @@
-## commit convention
+# Commit Convention
 커밋 시 커밋 메시지는 아래 내용과 같이 작성해주세요
 1. 커밋헤더 : [Tag]: [커밋내용](#issue number)
   - 관련 이슈가 있는 경우 issue number달아줄 것.
