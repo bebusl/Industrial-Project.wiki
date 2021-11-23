@@ -1,5 +1,3 @@
-Welcome to the Industrial-Project wiki!
-
 ## commit convention
 커밋 시 커밋 메시지는 아래 내용과 같이 작성해주세요
 1. 커밋헤더 : [Tag]: [커밋내용](#issue number)
